@@ -45,7 +45,7 @@ Time sync: Cloudflare, Akamai, timeapi.io, worldtimeapi or NIST, whichever answe
 It needs WiFi, but the globe, sun and clock still work offline from internal astronomy math.
 Notable engineering
 The land is a compact bitmap in hex strings, with outlines stored as delta-encoded polylines.
-The globe only redraws when something changes, which fixed the v2/v3 flicker and endless-refresh bug.
+The globe only redraws when something changes,
 Radar memory is released when you leave that page, and gc() is called regularly.
 Network jobs run one at a time in the background (time sync, then location, then weather) with failure back-off.
 The WiFi password prompt is left blank so Bruce's saved credentials can be used.
